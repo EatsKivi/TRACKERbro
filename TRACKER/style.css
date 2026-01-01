@@ -1,0 +1,43 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f0f0f0;
+  padding: 20px;
+}
+
+.card {
+  background: #fff;
+  padding: 15px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.tasks label {
+  display:block;
+  margin:5px 0;
+}
+
+button {
+  margin:5px;
+  padding:10px;
+  font-size:1.2rem;
+  cursor:pointer;
+}
+
+button.active {
+  border: 2px solid green;
+  border-radius: 5px;
+}
+
+.progress-bar {
+  background:#ddd;
+  border-radius:5px;
+  overflow:hidden;
+  margin:5px 0;
+}
+
+.progress-fill {
+  background:#4caf50;
+  height:20px;
+  width:0;
+}

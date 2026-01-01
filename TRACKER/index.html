@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Daily One-Tap Tracker</title>
+<link rel="stylesheet" href="style.css">
+<!-- Chart.js CDN for graphs -->
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<div class="card">
+  <h3>How was your day?</h3>
+  <div id="moods">
+    <button data-mood="😞">😞</button>
+    <button data-mood="😐">😐</button>
+    <button data-mood="🙂">🙂</button>
+    <button data-mood="😄">😄</button>
+  </div>
+</div>
+
+<div class="card">
+  <h3>Tasks</h3>
+  <div class="tasks" id="tasks"></div>
+</div>
+
+<div class="card">
+  <button id="save">Save Today</button>
+</div>
+
+<div class="card" id="summary">
+  <!-- Today summary -->
+</div>
+
+<div class="card" id="dashboard">
+  <h3>Overall Progress (Live)</h3>
+  <div id="taskProgress"></div>
+  <div id="moodTrend"></div>
+</div>
+
+<div class="card">
+  <h3>Task Progress Over Time</h3>
+  <canvas id="taskChart" height="200"></canvas>
+</div>
+
+<div class="card">
+  <h3>Mood Trend Over Time</h3>
+  <canvas id="moodChart" height="100"></canvas>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
